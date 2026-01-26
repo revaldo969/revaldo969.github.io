@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #00d9ff 0%, #ff12db 100%);
+    color: rgb(255, 255, 255);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    text-align: center;
+    animation: fadeIn 0.1s ease;
+}
+
+header {
+    margin-bottom: 40px;
+}
+
+.title {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    animation: bounce 0.5s infinite alternate;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+.search-container {
+    background: linear-gradient(135deg, #00d9ff 0%, #ff12db 100%);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    margin-bottom: 30px;
+}
+
+.input-group {
+    display: flex;
+    margin-bottom: 30px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#nameInput {
+    flex: 1;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 50px 0 0 50px;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+    
+}
+
+#nameInput:focus {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.5);
+}
+
+#searchBtn {
+    padding: 15px 30px;
+    background: linear-gradient(135deg, #ff12db 0%, #00d9ff 100%);
+    color: white;
+    border: none;
+    border-radius: 0 50px 50px 0;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#searchBtn:hover {
+    background: linear-gradient(135deg, #ff12db 0%, #00d9ff 100%);
+    transform: translateY(-2px);
+}
+
+.suggestions {
+    margin-top: 20px;
+}
+
+.suggestions p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.name-options {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.name-option {
+    background: linear-gradient(135deg, #ff12db 0%, #00d9ff 100%);
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.name-option:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.05);
+}
+
+footer {
+    margin-top: 30px;
+    opacity: 0.7;
+    font-size: 0.9rem;
+
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-10px);
+    }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .title {
+        font-size: 2.2rem;
+    }
+    
+    .input-group {
+        flex-direction: column;
+    }
+    
+    #nameInput {
+        border-radius: 50px;
+        margin-bottom: 10px;
+    }
+    
+    #searchBtn {
+        border-radius: 50px;
+    }
+    
+    .search-container {
+        padding: 30px 20px;
+    }
+}
